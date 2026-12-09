@@ -89,4 +89,22 @@ http://181.78.79.131:8000/play/a0mo
 #EXTVLCOPT:network-caching=1000
 http://181.78.79.131:8000/play/a0q9
 
+#EXTINF:-1 tvg-id="T13Radio.cl" tvg-name="T13 Radio" group-title="Chile",T13 Radio
+https://pantera1-100gb-cl-movistar.dps.live/t13radio/t13radio.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CanalA05H.cl" tvg-name="Canal 2 (a05h)" group-title="Chile",Canal 2 (a05h)
+http://181.78.88.113:9800/play/a05h/index.m3u8
+
+#EXTINF:-1 tvg-id="Mega.cl" tvg-name="Mega" group-title="Chile",Mega
+https://pantera1-100gb-cl-movistar.dps.live/mega/mega.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Mega2.cl" tvg-name="Mega 2 (EE. UU.)" group-title="Chile",Mega 2 (EE. UU.)
+http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
+
+#EXTINF:-1 tvg-id="T13.cl" tvg-name="T13 (Canal 13)" group-title="Chile",T13 (Canal 13)
+https://redirector.dps.live/hls/t13/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVChile.cl" tvg-name="TV Chile" group-title="Chile",TV Chile
+https://cdnbarinas.tvzamora.com/tvchile/index.m3u8
+
 
