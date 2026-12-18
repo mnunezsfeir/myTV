@@ -10,6 +10,10 @@ https://pantera1-100gb-cl-movistar.dps.live/mega/mega.smil/mega/livestream0/chun
 #EXTVLCOPT:network-caching=1000
 http://181.78.79.131:8000/play/a0qn
 
+#EXTINF: -1 tvg-logo="https://i.imgur.com/a6m1yWP.png" group-title="Chile", Mega | HD | Santiago (opción 3)
+https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8
+
+
 #EXTINF: -1 tvg-logo="https://i.imgur.com/A4qzem2.png" group-title="Chile", Canal 13 | HD | Santiago (opción 1)
 https://unlimited1-cl-isp.dps.live/t13radio/t13radio.smil/playlist.m3u8
 
@@ -28,11 +32,14 @@ https://mdstrm.com/live-stream-playlist/533adcc949386ce765657d7c.m3u8
 #EXTVLCOPT:network-caching=1000
 http://181.78.79.131:8000/play/a0pm
 
-#EXTINF: -1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/27/Logotipo_Principal_de_Chilevisi%C3%B3n.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Chile", CHV
+#EXTINF: -1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/27/Logotipo_Principal_de_Chilevisi%C3%B3n.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Chile", CHV 1
 #EXTINF:0 group-title="Chile",CHV
 #EXTGRP:Chile
 #EXTVLCOPT:network-caching=1000
 http://181.78.79.131:8000/play/a0r0
+
+#EXTINF: -1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/27/Logotipo_Principal_de_Chilevisi%C3%B3n.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Chile", CHV 2
+https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/chv/chv.smil/playlist.m3u8
 
 #EXTINF:0 group-title="Noticias",CNN Español
 #EXTGRP:Noticias
